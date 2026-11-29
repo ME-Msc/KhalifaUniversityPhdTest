@@ -2,10 +2,10 @@
   "enabled": true,
   "algorithm": "PBKDF2-SHA256",
   "iterations": 180000,
-  "salt": "XRdvA1A7HzPUccsoghE9kg",
-  "hash": "PkQbOldKK15yk55ytH_0bArrwUF6ZKfWviT3I2hNPZI",
-  "updatedAt": "2026-11-27T07:13:02.261Z",
-  "validUntil": "2026-11-29T07:13:02.261Z",
+  "salt": "ocFpJXUzP6_4kzEudaT_jg",
+  "hash": "JoULYDNE4_g1sqxTR8btA0xrVYDzBnuWATY34KtT6HU",
+  "updatedAt": "2026-11-29T06:06:33.286Z",
+  "validUntil": "2026-12-01T06:06:33.286Z",
   "codeLength": 10,
-  "codeFingerprint": "4a14de2764"
+  "codeFingerprint": "048cccd1c8"
 }
